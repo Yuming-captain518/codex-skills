@@ -1,0 +1,4 @@
+interface:
+  display_name: "复古半调海报"
+  short_description: "中文文案转复古报刊半调哲思海报"
+  default_prompt: "Use $retro-halftone-poster to turn this Chinese quote into a retro halftone editorial poster."

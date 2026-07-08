@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信视频号采集"
+  short_description: "通过集蜂云采集微信视频号账号作品表格"
+  default_prompt: "Use $wechat-video-fetch to collect videos for a WeChat Channels account."
