@@ -1,0 +1,4 @@
+interface:
+  display_name: "美晶朋友圈文案"
+  short_description: "按已确认排版生成事实准确、克制高级的美晶产品朋友圈海报配文"
+  default_prompt: "Use $raching-moments-copy to write a fact-checked WeChat Moments caption for these RACHING product posters."

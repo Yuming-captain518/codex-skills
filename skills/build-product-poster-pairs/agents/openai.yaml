@@ -1,0 +1,4 @@
+interface:
+  display_name: "双方案产品海报"
+  short_description: "生成双方案产品海报与可直接复制的精简十字段提示词"
+  default_prompt: "使用 $build-product-poster-pairs，参考我提供的海报，为指定产品生成 9:16 双方案海报和可直接复制的十字段提示词。"
