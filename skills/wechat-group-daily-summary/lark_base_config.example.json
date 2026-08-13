@@ -1,0 +1,25 @@
+{
+    "enabled":  false,
+    "base_name":  "\u003cBASE_NAME\u003e",
+    "base_token":  "\u003cBASE_TOKEN\u003e",
+    "base_url":  "\u003cBASE_URL\u003e",
+    "table_name":  "\u003cTABLE_NAME\u003e",
+    "table_id":  "\u003cTABLE_ID\u003e",
+    "default_view_id":  "\u003cDEFAULT_VIEW_ID\u003e",
+    "unique_field":  "\u003cUNIQUE_FIELD\u003e",
+    "identity":  "\u003cIDENTITY\u003e",
+    "knowledge_sync":  {
+                           "enabled":  false,
+                           "knowledge_table_name":  "\u003cKNOWLEDGE_TABLE_NAME\u003e",
+                           "knowledge_table_id":  "\u003cKNOWLEDGE_TABLE_ID\u003e",
+                           "daily_table_name":  "\u003cDAILY_TABLE_NAME\u003e",
+                           "daily_table_id":  "\u003cDAILY_TABLE_ID\u003e",
+                           "builder_script":  "\u003cBUILDER_SCRIPT\u003e",
+                           "sync_script":  "\u003cSYNC_SCRIPT\u003e"
+                       },
+    "resource_doc_sync":  {
+                              "enabled":  false,
+                              "config_file":  "\u003cCONFIG_FILE\u003e",
+                              "instructions_file":  "\u003cINSTRUCTIONS_FILE\u003e"
+                          }
+}
