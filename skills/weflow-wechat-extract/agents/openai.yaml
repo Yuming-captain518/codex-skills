@@ -1,0 +1,6 @@
+interface:
+  display_name: "WeFlow 微信聊天记录"
+  short_description: "搜索、拉取并导出本机微信聊天数据"
+  default_prompt: "使用 $weflow-wechat-extract 拉取指定联系人或群聊的微信聊天记录。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,12 @@
+{
+    "enabled":  false,
+    "wiki_url":  "\u003cWIKI_URL\u003e",
+    "wiki_node_token":  "\u003cWIKI_NODE_TOKEN\u003e",
+    "doc_token":  "\u003cDOC_TOKEN\u003e",
+    "title":  "\u003cTITLE\u003e",
+    "identity":  "\u003cIDENTITY\u003e",
+    "append_mode":  "\u003cAPPEND_MODE\u003e",
+    "parent_is_index_page":  true,
+    "daily_title_format":  "\u003cDAILY_TITLE_FORMAT\u003e",
+    "dedupe_key":  "\u003cDEDUPE_KEY\u003e"
+}

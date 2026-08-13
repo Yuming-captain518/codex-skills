@@ -1,0 +1,4 @@
+interface:
+  display_name: "系列人物头像提示词"
+  short_description: "将极短人物关键词扩写为可直接生成图片的完整中文头像提示词"
+  default_prompt: "使用 $generate-avatar-prompt 将“年轻程序员”扩写成完整的中文人物头像生成提示词。"

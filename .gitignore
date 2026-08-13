@@ -1,6 +1,23 @@
-__pycache__/
-*.py[cod]
-.env
-.env.*
-config.json
+# Private configuration
+**/config.json
+**/*_config.json
+!**/*.example.json
+
+# Environment and credentials
+**/.env
+**/.env.*
+**/*secret*
+**/*credential*
+**/*token*
+**/*private-key*
+
+# Generated files
+**/__pycache__/
+**/*.py[cod]
+**/.DS_Store
+**/Thumbs.db
+
+# Local output
+output/
 outputs/
+tmp/
